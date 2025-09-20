@@ -1,0 +1,12 @@
+:root{
+  --bg: #0f1720;
+  --card: #0c1116;
+  --accent: #e91e63; /* pink bar color */
+  --text: #ffffff;
+  --muted: #aeb6c0;
+}
+
+*{ box-sizing: border-box; font-family: Inter, system-ui, sans-serif; }
+body, html, #root { height:100%; margin:0; background:linear-gradient(180deg,#081018,#0b1218); display:flex; align-items:center; justify-content:center; }
+
+.app-root{ width:360px; max-width:95%; }

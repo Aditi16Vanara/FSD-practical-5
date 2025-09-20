@@ -1,0 +1,96 @@
+.calculator-wrap{
+  background: var(--card);
+  border-radius: 12px;
+  padding: 0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  color: var(--text);
+  overflow: hidden;
+}
+
+.display{
+  padding: 18px;
+  text-align: right;
+  background: linear-gradient(180deg,#071017,#07151a);
+  border-bottom: 6px solid rgba(255,255,255,0.02);
+}
+
+.display .small{
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom:6px;
+}
+
+.display .expression{
+  font-size: 22px;
+  letter-spacing: 0.5px;
+  word-break: break-all;
+}
+
+.ops-row{
+  display:flex;
+  gap:0;
+  background: var(--accent);
+  padding: 12px 8px;
+  justify-content: space-between;
+}
+
+.ops-row .op{
+  flex:1;
+  margin:0 6px;
+  background: transparent;
+  border: none;
+  color:white;
+  font-weight:700;
+  font-size:18px;
+  padding:8px 10px;
+  cursor:pointer;
+}
+
+.ops-row .del{ color:#fff; background:transparent; opacity:0.95; }
+
+.pad{
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  gap:18px;
+  padding: 22px;
+  background: linear-gradient(180deg,#071018,#07111a);
+}
+
+.pad button{
+  background: transparent;
+  border: none;
+  color: var(--text);
+  font-size:20px;
+  padding:18px 0;
+  cursor:pointer;
+  border-radius:8px;
+}
+
+.equal{
+  background: transparent;
+  font-weight:700;
+}
+
+.bottom-row{
+  display:flex;
+  gap:8px;
+  padding: 14px;
+  justify-content: space-between;
+  background: linear-gradient(180deg,#071017,#07111a);
+}
+
+.clear{
+  flex:1;
+  padding:8px 10px;
+  border-radius:8px;
+  background:#2b2b2b;
+  color:#fff;
+}
+
+.eval{
+  flex:1;
+  padding:8px 10px;
+  border-radius:8px;
+  background:#1f2937;
+  color:#fff;
+}
